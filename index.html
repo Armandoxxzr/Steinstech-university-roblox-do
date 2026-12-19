@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steinstech University</title>
+<meta name="claude:search" content="A Thai university homepage for Steinstech University with a sticky top tab bar where every topic slides down its own mega menu of links, plus a site search panel. Below are a campus photo hero, quick links, news and events, faculties and a footer. A TH/EN switch changes the whole page between Thai and English. Navy and white with gold accents and the university's atom seal; also called a mega menu, dropdown navigation or university website template.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main" data-en="Skip to main content">ข้ามไปยังเนื้อหาหลัก</a>
+
+<header class="hd" id="hd">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="Steinstech University หน้าแรก" data-en-label="Steinstech University home">
+      <img src="assets/logo.png" alt="" width="44" height="44">
+      <span><b>STEINSTECH</b><small>UNIVERSITY</small></span>
+    </a>
+    <nav class="nav" aria-label="เมนูหลัก" data-en-label="Main menu"><ul class="tabs" id="tabs"></ul></nav>
+    <div class="tools">
+      <button class="ic" id="sbtn" type="button" aria-label="ค้นหา" data-en-label="Search" aria-expanded="false" aria-controls="p-search">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.2-4.2"/></svg>
+      </button>
+      <div class="panel" id="p-search" role="region" aria-label="ค้นหาในเว็บไซต์" data-en-label="Search the site">
+        <div class="pin srch">
+          <form id="sf" role="search">
+            <label class="vh" for="q" data-en="Search the site">ค้นหาในเว็บไซต์</label>
+            <div class="field">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.2-4.2"/></svg>
+              <input id="q" type="search" placeholder="ค้นหาหลักสูตร บริการ หรือหน่วยงาน" data-en-ph="Search programs, services or offices" autocomplete="off">
+            </div>
+          </form>
+          <div id="res" aria-live="polite"></div>
+        </div>
+      </div>
+      <div class="lang" role="group" aria-label="ภาษา" data-en-label="Language"><button type="button" data-lang="th" lang="th" aria-pressed="true">TH</button><span aria-hidden="true">|</span><button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button></div>
+    </div>
+  </div>
+  <div class="sheet" id="sheet" aria-hidden="true"></div>
+</header>
+<div class="scrim" id="scrim" aria-hidden="true"></div>
+
+<main id="main">
+  <section class="hero" aria-labelledby="h1">
+    <div class="hin">
+      <p class="ey">Steinstech University</p>
+      <h1 id="h1"><span data-en="Because we believe in ">เพราะเราเชื่อใน</span><br><span data-en="the power of a new generation">พลังของคนรุ่นใหม่</span></h1>
+      <p class="lead" data-en="Building knowledge, discovering potential and turning science into innovation for the future.">ร่วมสร้างองค์ความรู้ ค้นพบศักยภาพ และเปลี่ยนวิทยาศาสตร์ให้เป็นนวัตกรรมเพื่ออนาคต</p>
+      <p class="tag" lang="en">Advancing Science, Technology &amp; Innovation for a Better Tomorrow</p>
+      <div class="cta">
+        <button class="btn" type="button" data-open="about"><span data-en="About the university">รู้จักมหาวิทยาลัย</span>
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+        <button class="btn ghost" type="button" data-open="edu"><span data-en="Explore programs">สำรวจหลักสูตร</span>
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <nav class="quick" id="quick" aria-label="ลิงก์ด่วน" data-en-label="Quick links"></nav>
+
+  <section class="band" aria-labelledby="nh">
+    <div class="wrap">
+      <div class="sh"><h2 id="nh" data-en="News &amp; Events">ข่าวสารและกิจกรรม</h2>
+        <button class="more" type="button" data-open="news"><span data-en="All news">ดูข่าวทั้งหมด</span>
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button></div>
+      <div class="ng">
+        <div><h3 class="sub" data-en="Latest news">ข่าวล่าสุด</h3><ul class="nl" id="nl"></ul></div>
+        <div><h3 class="sub" data-en="Upcoming events">กิจกรรมที่กำลังจะมาถึง</h3><ul class="el" id="el"></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band fac" aria-labelledby="fh">
+    <svg class="atom" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><ellipse cx="100" cy="100" rx="90" ry="34"/><ellipse cx="100" cy="100" rx="90" ry="34" transform="rotate(60 100 100)"/><ellipse cx="100" cy="100" rx="90" ry="34" transform="rotate(-60 100 100)"/></g><g fill="currentColor"><circle cx="100" cy="100" r="8"/><circle cx="190" cy="100" r="7"/><circle cx="55" cy="177.9" r="6"/><circle cx="55" cy="22.1" r="6"/></g></svg>
+    <div class="wrap">
+      <div class="sh"><h2 id="fh" data-en="Faculties &amp; Colleges">คณะและวิทยาลัย</h2>
+        <button class="more" type="button" data-open="edu"><span data-en="All programs">ดูหลักสูตรทั้งหมด</span>
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button></div>
+      <ul class="fl" id="fl"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="fg">
+      <div class="fb">
+        <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="44" height="44"><span><b>STEINSTECH</b><small>UNIVERSITY</small></span></a>
+        <p lang="en">Advancing Science, Technology &amp; Innovation for a Better Tomorrow</p>
+      </div>
+      <div class="fcols" id="fcols"></div>
+    </div>
+    <div class="fbot"><span data-en="© 2026 Steinstech University">© 2569 Steinstech University</span><span data-en="News, events, dates and links on this page are sample content.">ข่าว กิจกรรม วันที่ และลิงก์ในหน้านี้เป็นข้อมูลตัวอย่าง</span></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
